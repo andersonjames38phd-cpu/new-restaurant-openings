@@ -1,0 +1,53 @@
+[
+  {
+    "name": "BANH MI VINAM",
+    "city": "New York",
+    "area": "Manhattan",
+    "address": "72 NASSAU STREET",
+    "zip": "10038",
+    "phone": "(212) 510-7285",
+    "cuisineOrType": "Southeast Asian",
+    "stage": "Opening (pre-permit, operational)",
+    "firstInspectionDate": "2026-12-08",
+    "inspectionResult": "Grade N",
+    "riskLevel": null,
+    "latitude": 40.709623321351,
+    "longitude": -74.008310485729,
+    "sourceId": "50184408",
+    "source": "NYC DOHMH restaurant inspections"
+  },
+  {
+    "name": "GUSI",
+    "city": "New York",
+    "area": "Manhattan",
+    "address": "432 AVENUE OF THE AMERICAS",
+    "zip": "10011",
+    "phone": "(646) 370-5413",
+    "cuisineOrType": "Eastern European",
+    "stage": "Opening (pre-permit, operational)",
+    "firstInspectionDate": "2026-12-08",
+    "inspectionResult": "Grade A",
+    "riskLevel": null,
+    "latitude": 40.734526888986,
+    "longitude": -73.998885024507,
+    "sourceId": "50185431",
+    "source": "NYC DOHMH restaurant inspections"
+  },
+  {
+    "name": "FILOMENA'S CAFE & MARKET",
+    "city": "New York",
+    "area": "Queens",
+    "address": "69-02 QUEENS BOULEVARD",
+    "zip": "11377",
+    "phone": "(646) 773-4736",
+    "cuisineOrType": "Sandwiches",
+    "stage": "Opening (pre-permit, operational)",
+    "firstInspectionDate": "2026-12-08",
+    "inspectionResult": "Grade N",
+    "riskLevel": null,
+    "latitude": 40.740226998308,
+    "longitude": -73.895677662033,
+    "sourceId": "50186393",
+    "source": "NYC DOHMH restaurant inspections"
+  }
+]
